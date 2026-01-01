@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Silahkan Login</h2>
+        <form action="/login" method="post">
+            <p>Masukkan Nama Anda:</p>
+            <input type="text" name="nm" placeholder="Nama lengkap..." required>
+            <br><br>
+            <input type="submit" value="Login Sekarang">
+        </form>
+    </div>
+</body>
+</html>
